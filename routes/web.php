@@ -20,6 +20,7 @@ Route::get('dashboard', function () {
 Route::get('/program-form', [ProgramFormController::class, 'index'])->name('program-form');
 Route::post('/program-form', [ProgramFormController::class, 'store'])->name('program-form.submit');
 
+Route::get('/questions', [QuestionController::class, 'index'])->name('questions.index');
 Route::get('/questions/create', [QuestionController::class, 'create'])->name('questions.create');
 Route::post('/questions', [QuestionController::class, 'store'])->name('questions.store');
 

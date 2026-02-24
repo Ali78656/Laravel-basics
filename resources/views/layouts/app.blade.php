@@ -11,6 +11,7 @@
         <div class="container">
             <a class="navbar-brand" href="{{ url('/') }}">Program Management</a>
             <a class="nav-link text-light" href="{{ url('/program-form') }}">Program Form</a>
+            <a class="nav-link text-light" href="{{ route('questions.index') }}">View Questions</a>
             <a class="nav-link text-light" href="{{ route('questions.create') }}">Add Question</a>
             <a class="nav-link text-light" href="{{ route('student-profile.create') }}">Student Profile</a>
         </div>

@@ -10,6 +10,35 @@ use Illuminate\View\View;
 class QuestionController extends Controller
 {
     /**
+     * Show all questions with options and correct answer (filled bubble).
+     * Filter by course_id (eqb_co_id) when provided.
+     */
+    public function index(Request $request): View
+    {
+        $query = DB::table('exam_question_bank')->orderBy('id', 'desc');
+
+        $courseId = $request->query('course_id');
+        if ($courseId !== null && $courseId !== '') {
+            $query->where('eqb_co_id', $courseId);
+        }
+
+        $questions = $query->get();
+
+        foreach ($questions as $q) {
+            $q->options = DB::table('exam_question_bank_details')
+                ->where('eqbd_qb_id', $q->id)
+                ->orderBy('id')
+                ->get();
+        }
+
+        if ($request->ajax() || $request->wantsJson()) {
+            return view('questions._list', compact('questions', 'courseId'));
+        }
+
+        return view('questions.index', compact('questions', 'courseId'));
+    }
+
+    /**
      * Show the form to add a question with 4 options.
      */
     public function create(): View
