@@ -47,7 +47,7 @@ class QuestionController extends Controller
     }
 
     /**
-     * Save question to exam_question_bank and 4 options to exam_question_bank_details.
+     * Save question to exam_question_bank and 4 options to exam_question_bank_details here.
      */
     public function store(Request $request): RedirectResponse
     {

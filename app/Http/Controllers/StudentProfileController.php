@@ -11,7 +11,7 @@ use Illuminate\View\View;
 class StudentProfileController extends Controller
 {
     /**
-     * Show the student profile form.
+     * Show the student profile Form.
      */
     public function create(): View
     {

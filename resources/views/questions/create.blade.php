@@ -50,7 +50,7 @@
                 @error('question')<div class="invalid-feedback">{{ $message }}</div>@enderror
             </div>
 
-            <p class="text-muted small mb-3">Add 4 options. <strong>Admin:</strong> click the radio next to the option that is the correct answer. <strong>User:</strong> will later see these as choices and select one.</p>
+            <p class="text-muted small mb-3">Add 4 options <strong>Admin:</strong> click the radio next to the option that is the correct answer. <strong>User:</strong> will later see these as choices and select one.</p>
 
             <div class="mb-3">
                 <label for="option_1" class="form-label">Option 1</label>

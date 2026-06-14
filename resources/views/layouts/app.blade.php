@@ -14,6 +14,7 @@
             <a class="nav-link text-light" href="{{ route('questions.index') }}">View Questions</a>
             <a class="nav-link text-light" href="{{ route('questions.create') }}">Add Question</a>
             <a class="nav-link text-light" href="{{ route('student-profile.create') }}">Student Profile</a>
+            <a class="nav-link text-light" href="{{ route('voting.create') }}">Voting</a>
         </div>
     </nav>
 
